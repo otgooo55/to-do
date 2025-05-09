@@ -1,114 +1,11 @@
 .container {
-  min-height: 100vh;
-  padding-top: 60px;
-  background-color: #f3f5f7;
-  color: black;
-}
-.innerContainer {
-  width: 377px;
-  height: 290px;
-  border-radius: 8px;
-  background-color: #fff;
-  box-shadow: 0 0 12px rgba(0, 0, 0, 0.16);
-  text-align: center;
-  display: flex;
-  align-items: center;
-  justify-self: center;
-  flex-direction: column;
-}
-.title {
-  text-align: center;
-  color: #000;
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 28px;
-  margin-bottom: 20px;
-  padding-top: 24px;
-}
-.form {
   display: flex;
   gap: 6px;
-  width: 100%;
-  justify-content: center;
 }
-.item {
-  width: 280px;
-  height: 40px;
-  background-color: white;
-  border-radius: 6px;
-  border: 1px solid #e4e4e7;
+.taskInput {
+  width: 248px;
+  padding: 12px 16px;
 }
-.item1 {
-  width: 59px;
-  height: 40px;
-  border: none;
-  font-size: 14px;
-  color: #f9f9f9;
-  border-radius: 6px;
-  background-color: #3c82f6;
-}
-
-.button1 {
-  width: 38px;
-  height: 32px;
-  border: none;
-  font-size: 14px;
-  color: #f9f9f9;
-  border-radius: 6px;
-  background-color: #3c82f6;
-}
-.button2 {
-  width: 60px;
-  height: 32px;
-  border: none;
-  font-size: 14px;
-  color: #f9f9f9;
-  border-radius: 6px;
-  background-color: #3c82f6;
-}
-.button3 {
-  width: 87px;
-  height: 32px;
-  border: none;
-  font-size: 14px;
-  color: #f9f9f9;
-  border-radius: 6px;
-  background-color: #3c82f6;
-}
-.buttons {
-  display: flex;
-  justify-content: start;
-  padding-left: 16px;
-  padding: 20px;
-  gap: 6px;
-}
-.text1 {
-  font-size: 14px;
-  color: #6b7280;
-  text-align: center;
-  padding-block: 12px 40px;
-}
-.text2 {
-  font-size: 12px;
-  color: #6b7280;
-}
-.text3 {
-  color: rgba(59, 115, 237, 1);
-}
-.addButtons {
-  width: 345px;
-  height: 62px;
-  gap: 10px;
-  display: flex;
-  padding: 16px;
-  cursor: pointer;
-  border-radius: 6px;
-  align-items: center;
-  margin-bottom: 20px;
-  justify-content: start;
-  background-color: #f9fafb;
-}
-.item2 {
-  width: 20px;
-  height: 20px;
+.taskAddButton {
+  padding: 12px 16px;
 }
